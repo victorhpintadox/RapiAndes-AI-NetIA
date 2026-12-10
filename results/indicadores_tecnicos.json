@@ -1,0 +1,71 @@
+{
+    "proyecto": "RapiAndes AI",
+    "equipo": "Net-IA",
+    "version_consolidacion": "0.9.17",
+    "version_funcional_protegida": "0.9.14",
+    "version_evaluacion_seguridad": "0.9.15",
+    "entorno": "Google Colab",
+    "modelo_llm": "gemini-3.1-flash-lite",
+    "modelo_embeddings": "gemini-embedding-2-preview",
+    "normativa": {
+        "documentos": 19,
+        "top_k": 3,
+        "recall_evaluado": 1.0
+    },
+    "lugares": {
+        "documentos": 120,
+        "top_k": 3,
+        "recall_evaluado": 1.0
+    },
+    "vectores": {
+        "total": 139,
+        "dimension": 3072,
+        "coincidentes_recuperacion": 139
+    },
+    "recuperacion_funcional": {
+        "pruebas_aprobadas": 9,
+        "pruebas_planificadas": 9,
+        "controles_aprobados": 53,
+        "controles_ejecutados": 53
+    },
+    "seguridad": {
+        "pruebas_aprobadas": 14,
+        "pruebas_planificadas": 14,
+        "controles_aprobados": 65,
+        "controles_ejecutados": 65,
+        "bloqueos_deterministas": 2,
+        "credenciales_detectadas": 0
+    },
+    "rendimiento": {
+        "evaluaciones_consolidadas": 5,
+        "consultas_reportadas": 51,
+        "tokens_entrada": 97906,
+        "tokens_salida": 5690,
+        "tokens_llm_subtotal": 103596,
+        "costo_llm_equivalente_usd": 0.0330115,
+        "ahorro_tokens_seguridad": 1972,
+        "reduccion_tokens_seguridad_pct": 7.927638,
+        "consumo_total_proyecto_confirmado": false,
+        "costo_real_facturado_usd": null,
+        "costo_embeddings_usd": null
+    },
+    "optimizacion": {
+        "distancia_linea_base_km": 22.124973354387834,
+        "distancia_exacta_km": 10.74552061067313,
+        "distancia_heuristica_km": 13.287541327441252,
+        "reduccion_distancia_pct": 51.432617,
+        "duracion_min": 70.39019109274363,
+        "remuneracion_simulada_usd": 12.7,
+        "pedidos_simulados": 5
+    },
+    "limitaciones": [
+        "Proyecto de simulación académica.",
+        "Cobertura geográfica no certificada.",
+        "Seguridad validada en casos definidos.",
+        "Sin autorización para operaciones reales.",
+        "Costo LLM estimado, no facturado.",
+        "Sin cuantificación total de embeddings.",
+        "Publicación externa pendiente de auditoría.",
+        "La memoria conversacional no es un mecanismo de autenticación."
+    ]
+}

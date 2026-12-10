@@ -1,0 +1,11 @@
+﻿id,componente,version,estado
+EV-01,Integración funcional,0.9.0,INTEGRACION_FINAL_CONFORME
+EV-02,Cartografía local,0.8.1,CARTOGRAFIA_LOCAL_VALIDADA
+EV-03,Recuperación Gemini,0.9.6,GEMINI_RECUPERADO
+EV-04,Recuperación motor y RAG,0.9.7,MOTOR_Y_BASES_RAG_RECUPERADOS
+EV-05,Reconstrucción orquestador,0.9.9,ORQUESTADOR_RECONSTRUIDO
+EV-06,Recuperación funcional,0.9.10,RECUPERACION_FUNCIONAL_CONFORME
+EV-07,Corrección hardening,0.9.13,CORRECCION_REGEX_CONFORME
+EV-08,Publicación hardening,0.9.14,HARDENING_PUBLICADO_CONFORME
+EV-09,Seguridad adversarial final,0.9.15,SEGURIDAD_FINAL_CONFORME
+EV-10,Rendimiento y costos,0.9.16,RENDIMIENTO_COSTOS_CONSOLIDADOS

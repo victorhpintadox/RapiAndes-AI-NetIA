@@ -1,0 +1,5 @@
+# Dependencias geoespaciales adicionales
+# OSMnx no estaba disponible durante el cierre.
+# Validar compatibilidad antes de instalar.
+-r requirements.txt
+osmnx

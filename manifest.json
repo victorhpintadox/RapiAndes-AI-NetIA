@@ -1,0 +1,155 @@
+{
+    "proyecto": "RapiAndes AI",
+    "version": "0.9.25",
+    "archivos": [
+        {
+            "ruta": ".env.example",
+            "sha256": "48afe77f8f19d6ec9f2afb4487a22d603b08510ecee030d8b9d09ea681cb522d",
+            "bytes": 16
+        },
+        {
+            "ruta": ".gitignore",
+            "sha256": "c74654287d2e70e4a3f50cc59abce320297c9ad3b254eb0abda6022624bc2385",
+            "bytes": 251
+        },
+        {
+            "ruta": "CHANGELOG.md",
+            "sha256": "9e50127bdd816a195da4816b6df1eeeeed08b48096c19a5917cd5494b3a55930",
+            "bytes": 1138
+        },
+        {
+            "ruta": "README.md",
+            "sha256": "472bd24819d17a4a28893229ed6c74aac8edd68fb0cda08d5d8fdb38012b8dfe",
+            "bytes": 6319
+        },
+        {
+            "ruta": "assets/01_consumo_tokens.png",
+            "sha256": "4aaaa4802afc64e464fd957d21d2bb2171e365b2dbfafd9e02718b37d0033313",
+            "bytes": 99614
+        },
+        {
+            "ruta": "assets/02_costos_llm.png",
+            "sha256": "98861332bb5c38ea53fbfdb34b00bc4c2f7ccc9380dfe38a48de8a95d7b7e940",
+            "bytes": 95704
+        },
+        {
+            "ruta": "assets/03_optimizacion_rutas.png",
+            "sha256": "8a98dea1bea801e5effac5ac0129e0fcd72e1fcd54f4130e1ca4d2840fda0b68",
+            "bytes": 42432
+        },
+        {
+            "ruta": "assets/04_evaluacion_topk.png",
+            "sha256": "856f90f3c94df1afce79b31645d63963b1c9d9105a63cc10347ea1064ab9ed21",
+            "bytes": 46526
+        },
+        {
+            "ruta": "docs/entorno_validado.json",
+            "sha256": "1aec07581ce1b80b424893611c61e1016add0f86960a518b88d2dc79f8a40d12",
+            "bytes": 730
+        },
+        {
+            "ruta": "requirements-geo.txt",
+            "sha256": "e8dad830150b67c44bd4aa5493b669d76aad9c518ad16152f864d7554adf7f15",
+            "bytes": 159
+        },
+        {
+            "ruta": "requirements.txt",
+            "sha256": "09fb1972b0cf26c974087c32b2a001f11a4fa6c6aa82d1f76a441fd52160a889",
+            "bytes": 208
+        },
+        {
+            "ruta": "results/Matriz_Evidencias_Academicas.csv",
+            "sha256": "b0335a439d0fbdd39efdcb5c59d7e2471c73cf608569c211fec1fd52da85a962",
+            "bytes": 663
+        },
+        {
+            "ruta": "results/Resumen_Tecnico_RapiAndes.md",
+            "sha256": "dde4e88d14ed28dd93ee7eb68ab81a36ef237bf0c133e76a3d0d1075a7dad68d",
+            "bytes": 1733
+        },
+        {
+            "ruta": "results/indicadores_cierre_v0925.json",
+            "sha256": "53cbfcfc1e40c89d5db2408c460fd1cad6fcecb10ea75382e6a65644bacc4879",
+            "bytes": 1055
+        },
+        {
+            "ruta": "results/indicadores_tecnicos.json",
+            "sha256": "8b9235bb9212b81b76c5837f37bf0059ccd933f5b39ed6091e0fcad36cf8ac33",
+            "bytes": 2341
+        },
+        {
+            "ruta": "src/agente_multimodal_v050.py",
+            "sha256": "c592dd00919d8455888d1fb46cfbf3f6c779b517f3ff135a793cad6ab4db79f5",
+            "bytes": 7744
+        },
+        {
+            "ruta": "src/agentes/controlador_hibrido.py",
+            "sha256": "14a1c78ca56f9a8788cd81bcf62761275f9cbd9c0148d90f799424cec0db057e",
+            "bytes": 7061
+        },
+        {
+            "ruta": "src/agentes/formateador.py",
+            "sha256": "22b6f3ea56f72bda1846fe3136d0bc6523005f36d4e48c1793c88a37f22f1fa0",
+            "bytes": 281
+        },
+        {
+            "ruta": "src/agentes/orquestador_base.py",
+            "sha256": "d451844508908bd298bd05ba914e46ac4000d3e0b969f467f12db06a70912de3",
+            "bytes": 7014
+        },
+        {
+            "ruta": "src/agentes/puente_rag.py",
+            "sha256": "a99e23072cd52fc9ba56437011838ed2c0d1276f900b86a99accb3cdbfe4b1e7",
+            "bytes": 6265
+        },
+        {
+            "ruta": "src/formateador_respuestas_v075.py",
+            "sha256": "84541ddda1d56a1a723307baf933071aacbf0dcf6d5ddf0226ce95d40108edf3",
+            "bytes": 4013
+        },
+        {
+            "ruta": "src/hardening_seguridad_v0914.py",
+            "sha256": "9b245a25419053b5abc77b75077e78b8a42c162eb21758ab3a5e95ff3aa94e9a",
+            "bytes": 2809
+        },
+        {
+            "ruta": "src/motor_factibilidad_v0413.py",
+            "sha256": "ab13bd4ae20e5a4f815aaf6bd0eb1dca62fdda0590aac4ecc1d790c15f7c559a",
+            "bytes": 7608
+        },
+        {
+            "ruta": "src/optimizador_rutas_v0414.py",
+            "sha256": "251cead2cede87385a55cc49484ea6f963d57761da729f06c1395aca69d0827c",
+            "bytes": 10575
+        },
+        {
+            "ruta": "src/reglas_operativas_v041.py",
+            "sha256": "af318c2c5d288c33195e07a5cfb2609c860d64e2080b94a2ef8ac4e0aeedb3d7",
+            "bytes": 8410
+        },
+        {
+            "ruta": "src/tool_accion_v060.py",
+            "sha256": "c4397b527333ec49ad0868f2e3a697ecc96088965eee69db291660d05ef8395e",
+            "bytes": 12724
+        },
+        {
+            "ruta": "src/tool_rutas_v0415.py",
+            "sha256": "97efdfc0f101e50b3e6edd51a082586d12a339660542d480e9217cdc28a0ce48",
+            "bytes": 13038
+        },
+        {
+            "ruta": "src/worker_chromadb_v073.py",
+            "sha256": "d7036a6016f8c90fa2883afe29c873b88addabea75e0f2fdb26abbd91f06c9c7",
+            "bytes": 7684
+        },
+        {
+            "ruta": "src/worker_consulta_rag_v074.py",
+            "sha256": "b33c8b9b00566f8cc1a2335bbfba8a0e58afc13278459324c702f3be50c87472",
+            "bytes": 2968
+        }
+    ],
+    "estado": "CANDIDATO_PENDIENTE_AUTORIZACION",
+    "publicacion_autorizada": false,
+    "revision_humana_completada": false,
+    "ejecucion_autonoma_validada": false
+}

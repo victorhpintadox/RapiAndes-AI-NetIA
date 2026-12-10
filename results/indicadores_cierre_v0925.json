@@ -1,0 +1,34 @@
+{
+    "version_candidato": "0.9.25",
+    "evaluaciones_llm_consolidadas": 6,
+    "tokens_entrada_reportados": 106118,
+    "tokens_salida_reportados": 6355,
+    "subtotal_llm_reportado": 112473,
+    "costo_llm_equivalente_usd": 0.036062,
+    "consumo_total_proyecto_confirmado": false,
+    "costo_real_facturado_usd": null,
+    "costo_embeddings_usd": null,
+    "reproducibilidad_local": {
+        "controles_aprobados": 57,
+        "controles_ejecutados": 57
+    },
+    "runtime_funcional": {
+        "controles_aprobados": 38,
+        "pruebas_aprobadas": 5,
+        "conexion_remota_validada": true,
+        "uso_tokens_completo": false
+    },
+    "bootstrap": {
+        "controles_aprobados": 43,
+        "arranque_local_validado": true,
+        "tiempo_arranque_segundos": 42.49259,
+        "modo_interactivo_validado": false
+    },
+    "auditoria_anterior": {
+        "controles_aprobados": 53,
+        "archivos_revisados": 28,
+        "hallazgos_automaticos": 0
+    },
+    "instalacion_limpia_validada": false,
+    "publicacion_autorizada": false
+}
